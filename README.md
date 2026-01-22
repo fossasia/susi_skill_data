@@ -4,6 +4,11 @@ This is the storage place for susi skills. It is for now a temporary solution fo
 ## Installation
 This repository must be cloned along https://github.com/fossasia/susi_server to make it available to SUSI.AI.
 The production platform of http://susi.ai will do a `git pull origin master` every minute. That means, every change will be available very soon.
+> **Note for contributors:** 
+> This repository does not directly contain skill files. 
+> It acts as a data/configuration repository used by SUSI Server and SUSI CMS. 
+> Skills are created and managed via the SUSI platform, and this repository stores
+> structured models and metadata required by the system.
 
 ## Create a new skill
 Creation of a new skill is easy, DO NOT PANIC!
