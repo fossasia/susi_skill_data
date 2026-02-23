@@ -1,0 +1,15 @@
+::name Who Is Celebrity
+::category Knowledge
+::language en
+::author Love Chauhan
+::description Handles "Who is <celebrity>" queries with dynamic wildcard recognition
+
+Who is *
+!console:wiki *
+Here is a short description of $1 from Wikipedia.
+
+Who is Susi
+Susi is an open source artificial intelligence project developed by the FOSSASIA community.
+
+Who is the president of the United States
+!console:wiki President of the United States
